@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo — TechZone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="../css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <i class="bi bi-lightning-charge-fill text-warning me-2"></i>TechZone
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="carrito.html" class="btn btn-outline-warning position-relative">
+                        <i class="bi bi-cart3"></i> Carrito
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Catálogo de Productos</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="../index.html">Inicio</a></li>
+                    <li class="breadcrumb-item active">Catálogo</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Sidebar Filtros -->
+                <div class="col-lg-3 mb-4">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-3"><i class="bi bi-funnel me-2"></i>Filtros</h5>
+
+                            <h6 class="fw-bold mt-3">Categoría</h6>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" value="audio" id="cat-audio" checked>
+                                <label class="form-check-label" for="cat-audio">Audio</label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" value="wearables" id="cat-wearables" checked>
+                                <label class="form-check-label" for="cat-wearables">Wearables</label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" value="laptops" id="cat-laptops" checked>
+                                <label class="form-check-label" for="cat-laptops">Laptops</label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" value="gaming" id="cat-gaming" checked>
+                                <label class="form-check-label" for="cat-gaming">Gaming</label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" value="accesorios" id="cat-accesorios" checked>
+                                <label class="form-check-label" for="cat-accesorios">Accesorios</label>
+                            </div>
+
+                            <hr>
+
+                            <h6 class="fw-bold">Precio</h6>
+                            <input type="range" class="form-range" min="0" max="500" value="500" id="price-range">
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span>$0</span>
+                                <span id="price-value">$500</span>
+                            </div>
+
+                            <hr>
+
+                            <button class="btn btn-warning w-100">Aplicar Filtros</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grid de Productos -->
+                <div class="col-lg-9">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <p class="text-muted mb-0">Mostrando <strong>8</strong> productos</p>
+                        <select class="form-select w-auto">
+                            <option>Ordenar por: Relevancia</option>
+                            <option>Precio: Menor a Mayor</option>
+                            <option>Precio: Mayor a Menor</option>
+                            <option>Más Recientes</option>
+                        </select>
+                    </div>
+
+                    <div class="row g-4">
+                        <!-- Producto 1 -->
+                        <div class="col-sm-6 col-xl-4">
+                            <div class="card product-card border-0 shadow-sm h-100">
+                                <div class="product-img-wrapper">
+                                    <span class="badge bg-danger position-absolute top-0 start-0 m-2">-20%</span>
+                                    <div class="product-img-placeholder">
+                                        <i class="bi bi-headphones display-1 text-secondary"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <span class="text-muted small">Audio</span>
+                                    <h6 class="card-title mt-1">Auriculares Bluetooth Pro X</h6>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center mt-2">
+                                            <div>
+                                                <span class="text-decoration-line-through text-muted small">$79.99</span>
+                                                <span class="fw-bold fs-5 ms-1">$63.99</span>
+                                            </div>
+                                            <button class="btn btn-sm btn-warning" data-add-cart data-id="1" data-name="Auriculares Bluetooth Pro X" data-price="63.99">
+                                                <i class="bi bi-cart-plus"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Producto 2 -->
+                        <div class="col-sm-6 col-xl-4">
+                            <div class="card product-card border-0 shadow-sm h-100">
+                                <div class="product-img-wrapper">
+                                    <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                                    <div class="product-img-placeholder">
+                                        <i class="bi bi-smartwatch display-1 text-secondary"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <span class="text-muted small">Wearables</span>
+                                    <h6 class="card-title mt-1">Smartwatch Ultra Series 5</h6>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center mt-2">
+                                            <span class="fw-bold fs-5">$199.99</span>
+                                            <button class="btn btn-sm btn-warning" data-add-cart data-id="2" data-name="Smartwatch Ultra Series 5" data-price="199.99">
+                                                <i class="bi bi-cart-plus"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Producto 3 -->
+                        <div class="col-sm-6 col-xl-4">
+                            <div class="card product-card border-0 shadow-sm h-100">
+                                <div class="product-img-wrapper">
+                                    <div class="product-img-placeholder">
+                                        <i class="bi bi-keyboard display-1 text-secondary"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <span class="text-muted small">Gaming</span>
+                                    <h6 class="card-title mt-1">Teclado Mecánico RGB Gaming</h6>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center mt-2">
+                                            <span class="fw-bold fs-5">$54.99</span>
+                                            <button class="btn btn-sm btn-warning" data-add-cart data-id="3" data-name="Teclado Mecánico RGB Gaming" data-price="54.99">
+                                                <i class="bi bi-cart-plus"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Producto 4 -->
+                        <div class="col-sm-6 col-xl-4">
+                            <div class="card product-card border-0 shadow-sm h-100">
+                                <div class="product-img-wrapper">
+                                    <span class="badge bg-danger position-absolute top-0 start-0 m-2">-15%</span>
+                                    <div class="product-img-placeholder">
+                                        <i class="bi bi-speaker display-1 text-secondary"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <span class="text-muted small">Audio</span>
+                                    <h6 class="card-title mt-1">Parlante Portátil Waterproof</h6>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center mt-2">
+                                            <div>
+                                                <span class="text-decoration-line-through text-muted small">$45.99</span>
+                                                <span class="fw-bold fs-5 ms-1">$38.99</span>
+                                            </div>
+                                            <button class="btn btn-sm btn-warning" data-add-cart data-id="4" data-name="Parlante Portátil Waterproof" data-price="38.99">
+                                                <i class="bi bi-cart-plus"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Producto 5 -->
+                        <div class="col-sm-6 col-xl-4">
+                            <div class="card product-card border-0 shadow-sm h-100">
+                                <div class="product-img-wrapper">
+                                    <div class="product-img-placeholder">
+                                        <i class="bi bi-laptop display-1 text-secondary"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <span class="text-muted small">Laptops</span>
+                                    <h6 class="card-title mt-1">Laptop UltraSlim 14" i7</h6>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center mt-2">
+                                            <span class="fw-bold fs-5">$459.99</span>
+                                            <button class="btn btn-sm btn-warning" data-add-cart data-id="5" data-name="Laptop UltraSlim 14 i7" data-price="459.99">
+                                                <i class="bi bi-cart-plus"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Producto 6 -->
+                        <div class="col-sm-6 col-xl-4">
+                            <div class="card product-card border-0 shadow-sm h-100">
+                                <div class="product-img-wrapper">
+                                    <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                                    <div class="product-img-placeholder">
+                                        <i class="bi bi-controller display-1 text-secondary"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <span class="text-muted small">Gaming</span>
+                                    <h6 class="card-title mt-1">Control Inalámbrico Pro</h6>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center mt-2">
+                                            <span class="fw-bold fs-5">$49.99</span>
+                                            <button class="btn btn-sm btn-warning" data-add-cart data-id="6" data-name="Control Inalámbrico Pro" data-price="49.99">
+                                                <i class="bi bi-cart-plus"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold"><i class="bi bi-lightning-charge-fill text-warning me-2"></i>TechZone</h5>
+                    <p class="text-white-50">Tu tienda de confianza para gadgets y accesorios tecnológicos.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-bold mb-3">Navegación</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="../index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li class="mb-2"><a href="catalogo.html" class="text-white-50 text-decoration-none">Catálogo</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">Nosotros</a></li>
+                        <li class="mb-2"><a href="contacto.html" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-bold mb-3">Categorías</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Audio</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Wearables</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Laptops</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Gaming</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">Newsletter</h6>
+                    <p class="text-white-50 small">Suscríbete para recibir ofertas exclusivas.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="tu@email.com">
+                        <button class="btn btn-warning" type="button">Suscribir</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <p class="small text-white-50 text-center mb-0">&copy; 2026 TechZone. Proyecto académico — UTA FISEI.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

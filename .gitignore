@@ -1,0 +1,143 @@
+# ============================================================
+# .gitignore — TechZone
+# Configurado para tres tecnologías: Node.js, Python y Java
+# ============================================================
+
+# ------------------------------------------------------------
+# NODE.JS
+# ------------------------------------------------------------
+# node_modules/: Contiene todas las dependencias instaladas por npm.
+#   Se ignora porque cualquier desarrollador puede regenerarlas
+#   ejecutando "npm install" a partir del package.json.
+#   Subirlas al repositorio ocuparía cientos de MB innecesarios.
+node_modules/
+
+# package-lock.json de debug o cache de npm
+# npm-debug.log: Archivo de log generado cuando npm encuentra errores.
+#   No contiene código útil, solo diagnósticos temporales.
+npm-debug.log*
+
+# .env: Archivo de variables de entorno que puede contener
+#   claves API, contraseñas o tokens secretos.
+#   Nunca debe subirse al repositorio por seguridad.
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# dist/ y build/: Carpetas generadas automáticamente al compilar
+#   el proyecto. Se pueden regenerar en cualquier momento,
+#   por lo que no deben versionarse.
+dist/
+build/
+
+# .cache/: Caché generada por bundlers como Parcel o Webpack.
+#   Son archivos temporales que aceleran compilaciones locales.
+.cache/
+
+# ------------------------------------------------------------
+# PYTHON
+# ------------------------------------------------------------
+# __pycache__/: Carpeta donde Python almacena archivos .pyc
+#   (bytecode compilado). Se genera automáticamente al ejecutar
+#   scripts y no debe compartirse entre desarrolladores.
+__pycache__/
+*.py[cod]
+*$py.class
+
+# venv/ y .venv/: Entornos virtuales de Python que contienen
+#   las dependencias aisladas del proyecto. Cada desarrollador
+#   crea el suyo con "python -m venv venv", así que no se versiona.
+venv/
+.venv/
+env/
+
+# *.egg-info/: Metadatos generados al instalar paquetes Python
+#   en modo desarrollo. Son archivos temporales de distribución.
+*.egg-info/
+*.egg
+
+# .pytest_cache/: Caché generada por pytest al ejecutar pruebas.
+#   Son archivos temporales que no aportan al código fuente.
+.pytest_cache/
+
+# ------------------------------------------------------------
+# JAVA
+# ------------------------------------------------------------
+# *.class: Archivos compilados de Java (bytecode).
+#   Se generan al compilar con javac y no son código fuente.
+*.class
+
+# *.jar, *.war, *.ear: Archivos empaquetados de Java.
+#   Son el resultado de la compilación/empaquetado y pueden
+#   regenerarse a partir del código fuente.
+*.jar
+*.war
+*.ear
+
+# target/: Carpeta generada por Maven donde se almacenan
+#   los archivos compilados y el empaquetado final.
+target/
+
+# .gradle/ y build/: Carpetas generadas por Gradle
+#   con caché de compilación y archivos temporales.
+.gradle/
+
+# hs_err_pid*: Archivos de log de errores fatales de la JVM.
+#   Son diagnósticos temporales, no código del proyecto.
+hs_err_pid*
+
+# ------------------------------------------------------------
+# IDEs Y EDITORES (COMÚN A TODAS LAS TECNOLOGÍAS)
+# ------------------------------------------------------------
+# Estas carpetas contienen configuraciones locales de cada
+# desarrollador (temas, plugins, breakpoints, etc.).
+# Cada persona configura su IDE de forma diferente,
+# por lo que no deben compartirse.
+
+# Visual Studio Code
+.vscode/
+
+# IntelliJ IDEA / WebStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+nbproject/private/
+
+# ------------------------------------------------------------
+# SISTEMA OPERATIVO
+# ------------------------------------------------------------
+# Archivos ocultos generados por el sistema operativo.
+# No tienen relación con el proyecto y ensucian el repositorio.
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# ------------------------------------------------------------
+# ARCHIVOS MULTIMEDIA PESADOS
+# ------------------------------------------------------------
+# Imágenes originales de alta resolución o archivos de diseño.
+# Solo se versionan las imágenes optimizadas para la web.
+*.psd
+*.ai
+*.sketch

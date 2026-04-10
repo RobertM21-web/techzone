@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechZone — Gadgets y Accesorios Tecnológicos</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- NAVBAR - Feature: navbar-footer (Integrante 1) -->
+    <!-- ============================================================ -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-lightning-charge-fill text-warning me-2"></i>TechZone
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/catalogo.html">Catálogo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/about.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/contacto.html">Contacto</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="pages/carrito.html" class="btn btn-outline-warning position-relative">
+                        <i class="bi bi-cart3"></i> Carrito
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================================ -->
+    <!-- HERO SECTION - Feature: hero-home (Integrante 2) -->
+    <!-- ============================================================ -->
+    <header class="hero-section text-white text-center">
+        <div class="hero-overlay"></div>
+        <div class="container position-relative py-5">
+            <div class="row justify-content-center py-5">
+                <div class="col-lg-8">
+                    <span class="badge bg-warning text-dark mb-3 px-3 py-2 fs-6">🔥 Ofertas de Temporada</span>
+                    <h1 class="display-3 fw-bold mb-3">La mejor tecnología al mejor precio</h1>
+                    <p class="lead mb-4 opacity-75">Descubre nuestra selección de gadgets, accesorios y dispositivos tecnológicos con envío a todo Ecuador.</p>
+                    <div class="d-flex gap-3 justify-content-center flex-wrap">
+                        <a href="pages/catalogo.html" class="btn btn-warning btn-lg px-4">
+                            <i class="bi bi-grid-3x3-gap me-2"></i>Ver Catálogo
+                        </a>
+                        <a href="#productos-destacados" class="btn btn-outline-light btn-lg px-4">
+                            <i class="bi bi-stars me-2"></i>Destacados
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- CATEGORÍAS RÁPIDAS -->
+    <!-- ============================================================ -->
+    <section class="py-4 bg-light">
+        <div class="container">
+            <div class="row g-3 text-center">
+                <div class="col-6 col-md-3">
+                    <a href="pages/catalogo.html" class="text-decoration-none">
+                        <div class="card border-0 shadow-sm category-card h-100">
+                            <div class="card-body py-4">
+                                <i class="bi bi-headphones display-4 text-warning"></i>
+                                <h6 class="mt-2 text-dark">Audio</h6>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <a href="pages/catalogo.html" class="text-decoration-none">
+                        <div class="card border-0 shadow-sm category-card h-100">
+                            <div class="card-body py-4">
+                                <i class="bi bi-smartwatch display-4 text-warning"></i>
+                                <h6 class="mt-2 text-dark">Wearables</h6>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <a href="pages/catalogo.html" class="text-decoration-none">
+                        <div class="card border-0 shadow-sm category-card h-100">
+                            <div class="card-body py-4">
+                                <i class="bi bi-laptop display-4 text-warning"></i>
+                                <h6 class="mt-2 text-dark">Laptops</h6>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <a href="pages/catalogo.html" class="text-decoration-none">
+                        <div class="card border-0 shadow-sm category-card h-100">
+                            <div class="card-body py-4">
+                                <i class="bi bi-controller display-4 text-warning"></i>
+                                <h6 class="mt-2 text-dark">Gaming</h6>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- PRODUCTOS DESTACADOS - Feature: hero-home (Integrante 2) -->
+    <!-- ============================================================ -->
+    <section class="py-5" id="productos-destacados">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Productos Destacados</h2>
+                <p class="text-muted">Los gadgets más populares de esta semana</p>
+            </div>
+            <div class="row g-4">
+                <!-- Producto 1 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card product-card border-0 shadow-sm h-100">
+                        <div class="product-img-wrapper">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-20%</span>
+                            <div class="product-img-placeholder">
+                                <i class="bi bi-headphones display-1 text-secondary"></i>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <span class="text-muted small">Audio</span>
+                            <h6 class="card-title mt-1">Auriculares Bluetooth Pro X</h6>
+                            <div class="mt-auto">
+                                <div class="d-flex align-items-center gap-2 mb-2">
+                                    <span class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                    </span>
+                                    <small class="text-muted">(128)</small>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="text-decoration-line-through text-muted small">$79.99</span>
+                                        <span class="fw-bold text-dark fs-5 ms-1">$63.99</span>
+                                    </div>
+                                    <a href="pages/producto.html" class="btn btn-sm btn-warning">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card product-card border-0 shadow-sm h-100">
+                        <div class="product-img-wrapper">
+                            <span class="badge bg-success position-absolute top-0 start-0 m-2">Nuevo</span>
+                            <div class="product-img-placeholder">
+                                <i class="bi bi-smartwatch display-1 text-secondary"></i>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <span class="text-muted small">Wearables</span>
+                            <h6 class="card-title mt-1">Smartwatch Ultra Series 5</h6>
+                            <div class="mt-auto">
+                                <div class="d-flex align-items-center gap-2 mb-2">
+                                    <span class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </span>
+                                    <small class="text-muted">(256)</small>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold text-dark fs-5">$199.99</span>
+                                    <a href="pages/producto.html" class="btn btn-sm btn-warning">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card product-card border-0 shadow-sm h-100">
+                        <div class="product-img-wrapper">
+                            <div class="product-img-placeholder">
+                                <i class="bi bi-keyboard display-1 text-secondary"></i>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <span class="text-muted small">Accesorios</span>
+                            <h6 class="card-title mt-1">Teclado Mecánico RGB Gaming</h6>
+                            <div class="mt-auto">
+                                <div class="d-flex align-items-center gap-2 mb-2">
+                                    <span class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star"></i>
+                                    </span>
+                                    <small class="text-muted">(89)</small>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold text-dark fs-5">$54.99</span>
+                                    <a href="pages/producto.html" class="btn btn-sm btn-warning">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 4 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card product-card border-0 shadow-sm h-100">
+                        <div class="product-img-wrapper">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-15%</span>
+                            <div class="product-img-placeholder">
+                                <i class="bi bi-speaker display-1 text-secondary"></i>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <span class="text-muted small">Audio</span>
+                            <h6 class="card-title mt-1">Parlante Portátil Waterproof</h6>
+                            <div class="mt-auto">
+                                <div class="d-flex align-items-center gap-2 mb-2">
+                                    <span class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                    </span>
+                                    <small class="text-muted">(67)</small>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="text-decoration-line-through text-muted small">$45.99</span>
+                                        <span class="fw-bold text-dark fs-5 ms-1">$38.99</span>
+                                    </div>
+                                    <a href="pages/producto.html" class="btn btn-sm btn-warning">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="pages/catalogo.html" class="btn btn-outline-dark btn-lg">Ver todos los productos <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- BANNER PROMOCIONAL -->
+    <!-- ============================================================ -->
+    <section class="promo-banner text-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h3 class="fw-bold mb-2">🚀 Envío gratis en compras mayores a $50</h3>
+                    <p class="mb-lg-0 opacity-75">Recibe tus gadgets favoritos directamente en la puerta de tu casa. Envíos a todo Ecuador.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="pages/catalogo.html" class="btn btn-warning btn-lg">Comprar ahora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- POR QUÉ ELEGIRNOS -->
+    <!-- ============================================================ -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-4">
+                        <i class="bi bi-truck display-4 text-warning"></i>
+                        <h5 class="mt-3 fw-bold">Envío Rápido</h5>
+                        <p class="text-muted">Entrega en 24-48 horas en las principales ciudades del país.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4">
+                        <i class="bi bi-shield-check display-4 text-warning"></i>
+                        <h5 class="mt-3 fw-bold">Garantía Total</h5>
+                        <p class="text-muted">Todos nuestros productos incluyen garantía de 12 meses.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4">
+                        <i class="bi bi-credit-card display-4 text-warning"></i>
+                        <h5 class="mt-3 fw-bold">Pago Seguro</h5>
+                        <p class="text-muted">Múltiples métodos de pago con encriptación SSL.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- FOOTER - Feature: navbar-footer (Integrante 1) -->
+    <!-- ============================================================ -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold"><i class="bi bi-lightning-charge-fill text-warning me-2"></i>TechZone</h5>
+                    <p class="text-white-50">Tu tienda de confianza para gadgets y accesorios tecnológicos. Calidad garantizada y los mejores precios del mercado.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white-50 fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white-50 fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white-50 fs-5"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-white-50 fs-5"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-bold mb-3">Navegación</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li class="mb-2"><a href="pages/catalogo.html" class="text-white-50 text-decoration-none">Catálogo</a></li>
+                        <li class="mb-2"><a href="pages/about.html" class="text-white-50 text-decoration-none">Nosotros</a></li>
+                        <li class="mb-2"><a href="pages/contacto.html" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-bold mb-3">Categorías</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="pages/catalogo.html" class="text-white-50 text-decoration-none">Audio</a></li>
+                        <li class="mb-2"><a href="pages/catalogo.html" class="text-white-50 text-decoration-none">Wearables</a></li>
+                        <li class="mb-2"><a href="pages/catalogo.html" class="text-white-50 text-decoration-none">Laptops</a></li>
+                        <li class="mb-2"><a href="pages/catalogo.html" class="text-white-50 text-decoration-none">Gaming</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">Newsletter</h6>
+                    <p class="text-white-50 small">Suscríbete para recibir ofertas exclusivas.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="tu@email.com">
+                        <button class="btn btn-warning" type="button">Suscribir</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="small text-white-50 mb-0">&copy; 2026 TechZone. Proyecto académico — UTA FISEI.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="small text-white-50 mb-0">Manejo y Configuración de Software</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

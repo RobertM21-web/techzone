@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto — TechZone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="../css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <i class="bi bi-lightning-charge-fill text-warning me-2"></i>TechZone
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="carrito.html" class="btn btn-outline-warning position-relative">
+                        <i class="bi bi-cart3"></i> Carrito
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="../index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="catalogo.html">Catálogo</a></li>
+                    <li class="breadcrumb-item active">Auriculares Bluetooth Pro X</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- DETALLE DEL PRODUCTO -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Imagen -->
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="product-img-placeholder" style="height: 400px;">
+                            <i class="bi bi-headphones display-1 text-secondary" style="font-size: 6rem;"></i>
+                        </div>
+                    </div>
+                    <!-- Thumbnails -->
+                    <div class="row g-2 mt-2">
+                        <div class="col-3">
+                            <div class="card border-0 shadow-sm">
+                                <div class="product-img-placeholder" style="height: 80px;">
+                                    <i class="bi bi-headphones fs-3 text-secondary"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="card border-0 shadow-sm">
+                                <div class="product-img-placeholder" style="height: 80px;">
+                                    <i class="bi bi-headphones fs-3 text-secondary"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="card border-0 shadow-sm">
+                                <div class="product-img-placeholder" style="height: 80px;">
+                                    <i class="bi bi-headphones fs-3 text-secondary"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info -->
+                <div class="col-lg-6">
+                    <span class="badge bg-success mb-2">En Stock</span>
+                    <h2 class="fw-bold">Auriculares Bluetooth Pro X</h2>
+
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </span>
+                        <span class="text-muted">(128 reseñas)</span>
+                    </div>
+
+                    <div class="mb-4">
+                        <span class="text-decoration-line-through text-muted fs-5">$79.99</span>
+                        <span class="fw-bold text-dark fs-2 ms-2">$63.99</span>
+                        <span class="badge bg-danger ms-2">-20%</span>
+                    </div>
+
+                    <p class="text-muted mb-4">Auriculares inalámbricos con cancelación de ruido activa, sonido Hi-Fi, batería de 30 horas y diseño ergonómico. Perfectos para trabajo, estudio y entretenimiento.</p>
+
+                    <!-- Especificaciones rápidas -->
+                    <div class="row g-3 mb-4">
+                        <div class="col-6">
+                            <div class="bg-light rounded p-3 text-center">
+                                <i class="bi bi-battery-full text-warning fs-4"></i>
+                                <p class="small mb-0 mt-1 fw-bold">30h Batería</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="bg-light rounded p-3 text-center">
+                                <i class="bi bi-bluetooth text-warning fs-4"></i>
+                                <p class="small mb-0 mt-1 fw-bold">Bluetooth 5.3</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="bg-light rounded p-3 text-center">
+                                <i class="bi bi-volume-off text-warning fs-4"></i>
+                                <p class="small mb-0 mt-1 fw-bold">ANC Activo</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="bg-light rounded p-3 text-center">
+                                <i class="bi bi-droplet text-warning fs-4"></i>
+                                <p class="small mb-0 mt-1 fw-bold">IPX5</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Color -->
+                    <div class="mb-4">
+                        <h6 class="fw-bold">Color:</h6>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-dark rounded-circle" style="width:35px;height:35px;" title="Negro"></button>
+                            <button class="btn btn-outline-secondary rounded-circle" style="width:35px;height:35px;background:#f5f5f5;" title="Blanco"></button>
+                            <button class="btn btn-outline-secondary rounded-circle" style="width:35px;height:35px;background:#1a3c6e;" title="Azul"></button>
+                        </div>
+                    </div>
+
+                    <!-- Agregar al carrito -->
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-warning btn-lg flex-grow-1" data-add-cart data-id="1" data-name="Auriculares Bluetooth Pro X" data-price="63.99">
+                            <i class="bi bi-cart-plus me-2"></i>Agregar al Carrito
+                        </button>
+                        <button class="btn btn-outline-dark btn-lg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                    </div>
+
+                    <!-- Info adicional -->
+                    <div class="mt-4 pt-4 border-top">
+                        <div class="d-flex align-items-center gap-3 mb-2">
+                            <i class="bi bi-truck text-warning"></i>
+                            <span class="small">Envío gratis en compras mayores a $50</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mb-2">
+                            <i class="bi bi-arrow-repeat text-warning"></i>
+                            <span class="small">Devolución gratuita en 30 días</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="bi bi-shield-check text-warning"></i>
+                            <span class="small">Garantía de 12 meses</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold"><i class="bi bi-lightning-charge-fill text-warning me-2"></i>TechZone</h5>
+                    <p class="text-white-50">Tu tienda de confianza para gadgets y accesorios tecnológicos.</p>
+                </div>
+                <div class="col-6 col-lg-4">
+                    <h6 class="fw-bold mb-3">Navegación</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="../index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li class="mb-2"><a href="catalogo.html" class="text-white-50 text-decoration-none">Catálogo</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">Nosotros</a></li>
+                        <li class="mb-2"><a href="contacto.html" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">Newsletter</h6>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="tu@email.com">
+                        <button class="btn btn-warning" type="button">Suscribir</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <p class="small text-white-50 text-center mb-0">&copy; 2026 TechZone. Proyecto académico — UTA FISEI.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>
